@@ -1,0 +1,1 @@
+# Mala-Mini-AI-Companion---Decode-Labs-Internship-Project-1
