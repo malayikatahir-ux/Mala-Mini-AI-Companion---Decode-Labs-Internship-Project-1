@@ -1,4 +1,18 @@
 # Mala — Mini AI Companion
+
+## Project guide
+
+Follow the Logic Lab conversation from a user reply to a rule based response. The output image shows what a session looks like.
+
+[Open notebook](Rule%20Based%20AI%20ChatBot.ipynb)
+
+```mermaid
+flowchart LR
+  A["User input"] --> B["Match a rule"] --> C["Next question"]
+```
+
+![Mala conversation](Mala_Chatbot_Output.png)
+
 ### Decode Labs Internship | Project 1 | Python
 
 ![Mala Project Cover](Mala_Project_Cover.png)
